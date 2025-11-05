@@ -3,14 +3,14 @@
         <Nullable>enable</Nullable>
         <ImplicitUsings>enable</ImplicitUsings>
         <WarningsAsErrors>nullable</WarningsAsErrors>
-        <LtsTargetFramework>net7.0</LtsTargetFramework>
+        <LtsTargetFramework>net8.0</LtsTargetFramework>
         <LtsLangVersion>latest</LtsLangVersion>
     </PropertyGroup>
     <PropertyGroup>
-        <AvaloniaVersion>11.0.7</AvaloniaVersion>
+        <AvaloniaVersion>11.3.6</AvaloniaVersion>
     </PropertyGroup>
     <PropertyGroup>
-        <Version>0.0.1</Version>
+        <Version>11.3.6</Version>
         <Authors>Tulesha</Authors>
         <Product>Avalonia.Controls.ToolBar</Product>
         <Description>ToolBar and ToolBarTray controls for Avalonia (port of WPF)</Description>

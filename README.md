@@ -1,6 +1,6 @@
-# Avalonia.Controls.ToolBar
+# ToolBarControls.Avalonia
 
-[![NuGet](https://img.shields.io/nuget/v/AvaloniaControlsToolBar)](https://www.nuget.org/packages/AvaloniaControlsToolBar) [![downloads](https://img.shields.io/nuget/dt/AvaloniaControlsToolBar)](https://www.nuget.org/packages/AvaloniaControlsToolBar)
+[![NuGet](https://img.shields.io/nuget/v/Tulesha.ToolBarControls.Avalonia)](https://www.nuget.org/packages/Tulesha.ToolBarControls.Avalonia) [![downloads](https://img.shields.io/nuget/dt/Tulesha.ToolBarControls.Avalonia)](https://www.nuget.org/packages/Tulesha.ToolBarControls.Avalonia)
 
 ## Description
 
@@ -29,8 +29,8 @@ ToolBar and ToolBarTray controls for Avalonia (port of WPF)
 
 ## ToolBar.Demo
 
-![](https://github.com/Tulesha/Avalonia.Controls.ToolBar/blob/main/.github/workflows/ToolBarSample.gif)
+![](https://github.com/Tulesha/ToolBarControls.Avalonia/blob/main/workflows/ToolBarSample.gif)
 
 ## ToolBarTray.Demo
 
-![](https://github.com/Tulesha/Avalonia.Controls.ToolBar/blob/main/.github/workflows/ToolBarTraySample.gif)
+![](https://github.com/Tulesha/ToolBarControls.Avalonia/blob/main/workflows/ToolBarTraySample.gif)

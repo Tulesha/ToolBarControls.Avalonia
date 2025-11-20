@@ -4,33 +4,45 @@
 
 ## Description
 
-ToolBar and ToolBarTray controls for Avalonia (port of WPF)
+This package provides two custom controls for Avalonia UI: `ToolBar` and `ToolBarTray`. These controls enable the
+creation
+of flexible, dockable toolbars with overflow functionality similar to traditional desktop applications. The
+`ToolBarTray`
+acts as a container that can hold multiple `ToolBar` instances, allowing them to be organized in bands and supporting
+both
+horizontal and vertical orientations. The controls include features like drag-and-drop repositioning, overflow menus for
+space-constrained scenarios, and keyboard navigation support.
 
-## ToolBar API
+## API
 
-| Property Name    | Value          | Description                                            |
-|------------------|----------------|--------------------------------------------------------|
-| Orientation      | `Orientation`  | Defines the orientation of the `ToolBar`               |
-| Band             | `int`          | Defines which group the `Toolbar` has                  |
-| BandIndex        | `int`          | Defines which index in group the `ToolBar` has         |
-| IsOverflowOpen   | `bool`         | Defines whether the overflow menu `ToolBar` is open    |
-| HasOverflowItems | `bool`         | Defines whether the `Toolbar` has overflowing elements |
-| IsOverflowItem   | `bool`         | Defines is the `ToolBar` item overflowing              |
-| OverflowMode     | `OverflowMode` | Defines the overflow mode of the `ToolBar`             |
+**ToolBar Properties**
 
-## ToolBarTray API
+| PROPERTY NAME        | TYPE           | DESCRIPTION                                                                                                        |
+|----------------------|----------------|--------------------------------------------------------------------------------------------------------------------|
+| Orientation          | `Orientation`  | Gets or sets the orientation of the ToolBar. This property is inherited and coerced by the parent ToolBarTray.     |
+| Band                 | `int`          | Gets or sets the band number where ToolBar should be located within the ToolBarTray.                               |
+| BandIndex            | `int`          | Gets or sets the band index number where ToolBar should be located within the band of ToolBarTray.                 |
+| IsOverflowOpen       | `bool`         | Gets or sets whether the overflow popup for this control is currently open. Supports two-way binding.              |
+| HasOverflowItems     | `bool`         | Gets or sets whether the ToolBar has overflow items.                                                               |
+| IsOverflowItem       | `bool`         | Gets or sets whether the item should overflow. This is an attached property that can be applied to child controls. |
+| OverflowMode         | `OverflowMode` | Gets or sets the overflow mode of the ToolBar. Valid values are AsNeeded, Always, and Never.                       |
+| MinVisibleItemsCount | `uint`         | Gets or sets the count of items that will not be overflowed while resizing the control.                            |
 
-| Property Name | Value                 | Description                                                                             |
-|---------------|-----------------------|-----------------------------------------------------------------------------------------|
-| Background    | `IBrush?`             | Defines the background of `ToolBarTray`                                                 |
-| Orientation   | `Orientation`         | Defines the orientation of the `ToolBarTray` (affect to `ToolBar.Orientation` Property) |
-| IsLocked      | `bool`                | Defines whether the `ToolBarTray` is locked                                             |
-| ToolBars      | `Collection<ToolBar>` | Defines `Content` of `ToolBarTray`                                                      |
+**ToolBarTray Properties**
 
-## ToolBar.Demo
+| PROPERTY NAME | TYPE                  | DESCRIPTION                                                                                                            |
+|---------------|-----------------------|------------------------------------------------------------------------------------------------------------------------|
+| Background    | `IBrush?`             | Gets or sets the background brush of the ToolBarTray.                                                                  |
+| Orientation   | `Orientation`         | Gets or sets the orientation of the ToolBarTray (Horizontal or Vertical). Default is Horizontal.                       |
+| IsLocked      | `bool`                | Gets or sets whether the ToolBarTray is locked, preventing drag-and-drop repositioning of contained ToolBars.          |
+| ToolBars      | `Collection<ToolBar>` | Gets the collection of ToolBar controls contained within the ToolBarTray. This is the content property of the control. |
+
+## Demos
+
+**ToolBar Demo**
 
 ![](https://github.com/Tulesha/ToolBarControls.Avalonia/blob/main/workflows/ToolBarSample.gif)
 
-## ToolBarTray.Demo
+**ToolBarTray Demo**
 
 ![](https://github.com/Tulesha/ToolBarControls.Avalonia/blob/main/workflows/ToolBarTraySample.gif)

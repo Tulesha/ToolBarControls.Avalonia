@@ -89,7 +89,6 @@ public partial class ToolBarTray
 
     #endregion
 
-
     static ToolBarTray()
     {
         ToolBarThumb.DragDeltaEvent.AddClassHandler<ToolBarTray>(OnThumbDragDelta);
